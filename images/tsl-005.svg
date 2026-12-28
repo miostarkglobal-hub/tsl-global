@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Studio Icon Portrait placeholder image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222931"/>
+      <stop offset="100%" stop-color="#2D3642"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <rect x="34" y="34" width="532" height="682" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="52" y="52" width="496" height="646" fill="none" stroke="#0FB57A" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="6 6"/>
+  <text x="300" y="122" text-anchor="middle" fill="#0FB57A" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4">CELEBRITIES</text>
+  <g opacity="0.92"><circle cx="300" cy="316" r="34" fill="none" stroke="#0FB57A" stroke-width="2.5"/><path d="M236 410c0-34 29-56 64-56s64 22 64 56" fill="none" stroke="#0FB57A" stroke-width="2.5" stroke-linecap="round"/></g>
+  <text x="300" y="492" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="28" font-weight="600">Studio Icon Portrait</text>
+  <text x="300" y="528" text-anchor="middle" fill="#A7B4C2" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="2">TSL-005</text>
+  <line x1="250" y1="564" x2="350" y2="564" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="300" y="600" text-anchor="middle" fill="#8B9BAC" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="1.5">PLACEHOLDER IMAGE</text>
+  <text x="300" y="624" text-anchor="middle" fill="#6F8093" font-family="Inter, Arial, sans-serif" font-size="12">Replace with your photo (4:5 ratio)</text>
+</svg>

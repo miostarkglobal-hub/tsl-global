@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the complete TSL Global catalog of wall art frames — cars, anime, celebrities, and more. Search by name or product code and filter by category.">
+  <meta name="theme-color" content="#1B242D">
+  <title>Catalog — TSL Global</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="apple-touch-icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Full Collection</span>
+        <h1 class="page-title">Frame Catalog</h1>
+        <p class="page-subtitle">Search by name, category, or product code. Tap any frame to choose your size and enquire directly on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="catalog-controls">
+          <div class="search-wrap">
+            <label for="catalog-search" class="sr-only">Search wall art frames</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="catalog-search" class="search-input" placeholder="Search name, code, or style..." autocomplete="off">
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="16" height="16" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <div class="filter-row" id="filter-row" role="group" aria-label="Filter by category"></div>
+        </div>
+
+        <div class="catalog-status">
+          <span id="catalog-count">Loading frames...</span>
+          <button type="button" class="btn-ghost" id="catalog-reset" style="display:none;font-size:0.85rem;">Reset filters</button>
+        </div>
+
+        <div class="product-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

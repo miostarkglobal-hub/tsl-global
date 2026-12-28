@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Apex Turbo GT placeholder image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2A36"/>
+      <stop offset="100%" stop-color="#273747"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <rect x="34" y="34" width="532" height="682" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="52" y="52" width="496" height="646" fill="none" stroke="#0FB57A" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="6 6"/>
+  <text x="300" y="122" text-anchor="middle" fill="#0FB57A" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4">CARS</text>
+  <g opacity="0.92"><path d="M210 355h180l-18-48c-4-10-13-17-24-17h-96c-11 0-20 7-24 17l-18 48zm-10 0h200v34c0 6-5 11-11 11h-19v12a8 8 0 0 1-16 0v-12H246v12a8 8 0 0 1-16 0v-12h-19c-6 0-11-5-11-11v-34zm36 22a10 10 0 1 0 0 .1zm128 0a10 10 0 1 0 0 .1z" fill="none" stroke="#0FB57A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="300" y="492" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="28" font-weight="600">Apex Turbo GT</text>
+  <text x="300" y="528" text-anchor="middle" fill="#A7B4C2" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="2">TSL-001</text>
+  <line x1="250" y1="564" x2="350" y2="564" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="300" y="600" text-anchor="middle" fill="#8B9BAC" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="1.5">PLACEHOLDER IMAGE</text>
+  <text x="300" y="624" text-anchor="middle" fill="#6F8093" font-family="Inter, Arial, sans-serif" font-size="12">Replace with your photo (4:5 ratio)</text>
+</svg>

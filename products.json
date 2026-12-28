@@ -1,0 +1,138 @@
+{
+  "categories": [
+    "Cars",
+    "Anime",
+    "Celebrities",
+    "Others"
+  ],
+  "products": [
+    {
+      "code": "TSL-001",
+      "name": "Apex Turbo GT",
+      "category": "Cars",
+      "image": "images/tsl-001.svg",
+      "featured": true,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Matte Black",
+      "description": "Sharp automotive gallery print featuring clean studio lines and crisp contrast. Printed on heavyweight matte art paper and mounted inside a ready-to-hang frame.",
+      "tags": ["supercar", "gt", "racing", "auto", "poster"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-002",
+      "name": "Midnight Skyline",
+      "category": "Cars",
+      "image": "images/tsl-002.svg",
+      "featured": false,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Charcoal Black",
+      "description": "JDM street icon captured in a moody night composition. Designed for desks, bedrooms, and garage walls with crisp archival pigment inks.",
+      "tags": ["jdm", "street", "night", "drift", "coupe"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-003",
+      "name": "Crimson Ronin",
+      "category": "Anime",
+      "image": "images/tsl-003.svg",
+      "featured": true,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Matte Black",
+      "description": "Bold samurai-inspired anime wall art print with rich shadows and vivid highlights. Lightweight, glare-resistant front panel keeps artwork clear from any angle.",
+      "tags": ["samurai", "manga", "japan", "action", "katana"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-004",
+      "name": "Neo Tokyo Drift",
+      "category": "Anime",
+      "image": "images/tsl-004.svg",
+      "featured": false,
+      "material": "Slim Synthetic Wood & Clear Acrylic",
+      "colour": "Deep Slate Black",
+      "description": "Futuristic cyberpunk city aesthetics crafted for anime and manga collectors. Comes pre-fitted with backing hooks for effortless vertical mounting.",
+      "tags": ["cyberpunk", "tokyo", "neon", "manga", "city"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-005",
+      "name": "Studio Icon Portrait",
+      "category": "Celebrities",
+      "image": "images/tsl-005.svg",
+      "featured": true,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Matte Black",
+      "description": "Minimal monochrome celebrity portrait frame with balanced gallery margins. Adds timeless character to living rooms, studios, and entertainment corners.",
+      "tags": ["portrait", "icon", "monochrome", "cinema", "star"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-006",
+      "name": "Golden Era Legend",
+      "category": "Celebrities",
+      "image": "images/tsl-006.svg",
+      "featured": false,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Warm Walnut",
+      "description": "Classic editorial wall frame celebrating pop-culture greatness. Printed on fade-resistant matte paper sealed behind protective acrylic.",
+      "tags": ["legend", "music", "cinema", "classic", "retro"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-007",
+      "name": "Monochrome Horizon",
+      "category": "Others",
+      "image": "images/tsl-007.svg",
+      "featured": false,
+      "material": "Slim Synthetic Wood & Clear Acrylic",
+      "colour": "Matte Black",
+      "description": "Calm architectural landscape art print designed to anchor minimalist interiors and modern workspaces.",
+      "tags": ["minimal", "landscape", "abstract", "decor", "office"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    },
+    {
+      "code": "TSL-008",
+      "name": "Emerald Geometry",
+      "category": "Others",
+      "image": "images/tsl-008.svg",
+      "featured": true,
+      "material": "Engineered Matte Wood & Shatterproof Acrylic",
+      "colour": "Satin Black",
+      "description": "Contemporary geometric composition combining deep slate and fresh emerald tones. Pair alongside other gallery frames for a clean wall grid.",
+      "tags": ["geometric", "modern", "green", "abstract", "wall"],
+      "sizes": [
+        { "label": "A4 (8×12″)", "price": 250 },
+        { "label": "A3 (12×18″)", "price": 450 },
+        { "label": "A2 (18×24″)", "price": 799 }
+      ]
+    }
+  ]
+}
